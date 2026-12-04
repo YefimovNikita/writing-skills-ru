@@ -1,0 +1,24 @@
+{
+  "name": "writing-skills-ru",
+  "description": "Скиллы для русских текстов: humanizer-ru убирает признаки нейросети, copywriting-ru пишет тексты для людей",
+  "owner": {
+    "name": "Nikita Yefimov",
+    "url": "https://github.com/YefimovNikita"
+  },
+  "plugins": [
+    {
+      "name": "humanizer-ru",
+      "description": "Убирает признаки AI-письма из русского текста и не трогает живую речь автора и факты",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/humanizer-ru"]
+    },
+    {
+      "name": "copywriting-ru",
+      "description": "Пишет лендинги, письма, посты и тексты интерфейса на русском",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/copywriting-ru"]
+    }
+  ]
+}
